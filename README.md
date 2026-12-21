@@ -8,9 +8,12 @@ I work on enterprise platforms, distributed systems, integration and AI applied 
 
 | Repo | What it does | Status |
 |------|--------------| ------ |
+| dotneteverything (private) | A memory+RAG+messaging MCP connector in C# for agentic work, | ONGOING | 
+| apigatewaymcp | An API to MCP gateway in C#, configurable, MSSQL Based | ONGOING | 
+| vsts | A collection of VST2 plugins | ONGOING | 
+| [thesqlodatamcp](https://github.com/tonyexpo/thesqlodatamcp) | A SQL-to-MCP connector in C# with OData support, | SLOWLY ONGOING | 
 | [il-gioco-del-tris](https://github.com/tonyexpo/il-gioco-del-tris) | Demo code from my [YouTube Channel](https://www.youtube.com/watch?v=Rn5w7gGGM7s&list=PLRdUueZXmCFc) | ONGOING|
 | [llama-mcp](https://github.com/tonyexpo/llama-mcp) | A C# MCP server exposing a local llama.cpp service (e.g. LM Studio) to external clients such as Claude or OpenAI. | PARKED | 
-| [thesqlodatamcp](https://github.com/tonyexpo/thesqlodatamcp) | A SQL-to-MCP connector in C# with OData support, | ONGOING | 
 | [the-less-ai-like-writing-skill](https://github.com/tonyexpo/the-less-ai-like-writing-skill) | A portable skill to avoid AI-sounding text. | PARKED | 
 | [the-talk-me-as-per-anthropic-academy-skill](https://github.com/tonyexpo/the-talk-me-as-per-anthropic-academy-skill) | A skill based on the 4D framework to mitigate common model failure modes. | PARKED |
 
