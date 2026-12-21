@@ -8,7 +8,7 @@ I work on enterprise platforms, distributed systems, integration and AI applied 
 
 | Repo | What it does | Status |
 |------|--------------| ------ |
-| [il-gioco-del-tris](https://github.com/tonyexpo/il-gioco-del-tris) | Demo code from my YouTube Channel https://www.youtube.com/watch?v=Rn5w7gGGM7s&list=PLRdUueZXmCFc. | ONGOING|
+| [il-gioco-del-tris](https://github.com/tonyexpo/il-gioco-del-tris) | Demo code from my [YouTube Channel](https://www.youtube.com/watch?v=Rn5w7gGGM7s&list=PLRdUueZXmCFc) | ONGOING|
 | [llama-mcp](https://github.com/tonyexpo/llama-mcp) | A C# MCP server exposing a local llama.cpp service (e.g. LM Studio) to external clients such as Claude or OpenAI. | PARKED | 
 | [thesqlodatamcp](https://github.com/tonyexpo/thesqlodatamcp) | A SQL-to-MCP connector in C# with OData support, | ONGOING | 
 | [the-less-ai-like-writing-skill](https://github.com/tonyexpo/the-less-ai-like-writing-skill) | A portable skill to avoid AI-sounding text. | PARKED | 
