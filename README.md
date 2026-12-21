@@ -6,16 +6,15 @@ I work on enterprise platforms, distributed systems, integration and AI applied 
 
 ## What you'll find here
 
-| Repo | What it does |
-|------|--------------|
-| [il-gioco-del-tris](https://github.com/tonyexpo/il-gioco-del-tris) | A repeatable test bench for local and frontier LLMs: same WPF/MVVM project, same prompt, generated code and binaries committed exactly as produced. Video episodes are in Italian. |
-| [llama-mcp](https://github.com/tonyexpo/llama-mcp) | A C# MCP server exposing a local llama.cpp service (e.g. LM Studio) to external clients such as Claude or OpenAI. |
-| [thesqlodatamcp](https://github.com/tonyexpo/thesqlodatamcp) | A SQL-to-MCP connector in C# with serious OData support. |
-| [the-less-ai-like-writing-skill](https://github.com/tonyexpo/the-less-ai-like-writing-skill) | A portable skill to avoid AI-sounding text. |
-| [the-talk-me-as-per-anthropic-academy-skill](https://github.com/tonyexpo/the-talk-me-as-per-anthropic-academy-skill) | A skill based on the 4D framework to mitigate common model failure modes. |
+| Repo | What it does | Status |
+|------|--------------| ------ |
+| [il-gioco-del-tris](https://github.com/tonyexpo/il-gioco-del-tris) | Demo code from my YouTube Channel https://www.youtube.com/watch?v=Rn5w7gGGM7s&list=PLRdUueZXmCFc. | ONGOING|
+| [llama-mcp](https://github.com/tonyexpo/llama-mcp) | A C# MCP server exposing a local llama.cpp service (e.g. LM Studio) to external clients such as Claude or OpenAI. | PARKED | 
+| [thesqlodatamcp](https://github.com/tonyexpo/thesqlodatamcp) | A SQL-to-MCP connector in C# with OData support, | ONGOING | 
+| [the-less-ai-like-writing-skill](https://github.com/tonyexpo/the-less-ai-like-writing-skill) | A portable skill to avoid AI-sounding text. | PARKED | 
+| [the-talk-me-as-per-anthropic-academy-skill](https://github.com/tonyexpo/the-talk-me-as-per-anthropic-academy-skill) | A skill based on the 4D framework to mitigate common model failure modes. | PARKED |
 
 ## Elsewhere
 
-- Notes and projects: [antonioesposito.it](https://antonioesposito.it)
-- Field tests on video (Italian): [YouTube](https://www.youtube.com/@developerreactsita)
+- Website: [antonioesposito.it](https://antonioesposito.it)
 - Contact: [LinkedIn](https://www.linkedin.com/in/tonyexpo/)
