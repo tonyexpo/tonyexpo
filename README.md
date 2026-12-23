@@ -6,10 +6,13 @@ I work on enterprise platforms, distributed systems, integration and AI applied 
 
 ## What you'll find here
 
+
+
 | Repo | What it does | Status |
 |------|--------------| ------ |
 | dotneteverything | A memory+RAG+messaging MCP connector in C# for agentic work, | ONGOING | 
 | apigatewaymcp | An API to MCP gateway in C#, configurable, MSSQL Based | ONGOING | 
+| [theragportal](https://github.com/tonyexpo/theragportal) | A full hybrid RAG intranet portal | ONGOING | 
 | vsts | A collection of VST2 plugins | ONGOING | 
 | [il-gioco-del-tris](https://github.com/tonyexpo/il-gioco-del-tris) | Demo code from my [YouTube Channel](https://www.youtube.com/watch?v=Rn5w7gGGM7s&list=PLRdUueZXmCFc) | ONGOING|
 | [thesqlodatamcp](https://github.com/tonyexpo/thesqlodatamcp) | A SQL-to-MCP connector in C# with OData support, | ONGOING | 
