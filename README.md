@@ -15,6 +15,7 @@ I work on enterprise platforms, distributed systems, integration and AI applied 
 | theragportal| A full hybrid RAG intranet portal | ONGOING | 
 | vsts | A collection of VST2 plugins | ONGOING | 
 | [il-gioco-del-tris](https://github.com/tonyexpo/il-gioco-del-tris) | Demo code from my [YouTube Channel](https://www.youtube.com/watch?v=Rn5w7gGGM7s&list=PLRdUueZXmCFc) | ONGOING|
+| thedataportal | A data reporting / data warehouse intranet with full natural language query support | IDEA | 
 | [thesqlodatamcp](https://github.com/tonyexpo/thesqlodatamcp) | A SQL-to-MCP connector in C# with OData support, | ONGOING | 
 | [llama-mcp](https://github.com/tonyexpo/llama-mcp) | A C# MCP server exposing a local llama.cpp service (e.g. LM Studio) to external clients such as Claude or OpenAI. | PARKED | 
 | [the-less-ai-like-writing-skill](https://github.com/tonyexpo/the-less-ai-like-writing-skill) | A portable skill to avoid AI-sounding text. | DONE | 
